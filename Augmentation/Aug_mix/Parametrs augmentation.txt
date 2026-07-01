@@ -1,0 +1,10 @@
+hsv_h=0.015,  # Hue ±1.5%
+hsv_s=0.7,  # Saturation ±70%
+hsv_v=0.4,  # Value ±40%
+translate=0.1,  # Сдвиг на 10%
+scale=0.5,  # Масштаб 50-150%
+fliplr=0.5,  # Горизонтальный flip 50%
+mosaic=1.0,  # Mosaic на 100% эпох
+mixup=0.1,  # MixUp 10%
+copy_paste=0.3,  # Copy-Paste 30%
+erasing=0.4,  # Cutout 40%
